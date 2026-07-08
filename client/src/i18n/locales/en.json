@@ -28,8 +28,8 @@
     "featured": "Featured Collection",
     "popularBouquets": "Popular Bouquets",
     "viewAll": "View All Bouquets",
-    "whyUs": "Why Prestige",
-    "prestigeDifference": "The Prestige Difference",
+    "whyUs": "Why BELORA TASHKENT",
+    "prestigeDifference": "The BELORA TASHKENT Difference",
     "feature1Title": "Premium Quality",
     "feature1Desc": "Hand-selected blooms sourced from the world's finest growers",
     "feature2Title": "White-Glove Delivery",
@@ -45,7 +45,10 @@
     "newsletterDesc": "Receive exclusive offers, early access to new collections, and floral inspiration.",
     "newsletterPlaceholder": "Your email address",
     "newsletterButton": "Subscribe",
-    "bespokeArrangements": "Bespoke Arrangements"
+    "bespokeArrangements": "Bespoke Arrangements",
+    "locationSubtitle": "Visit Us",
+    "locationTitle": "Find Our Atelier",
+    "getDirections": "Get Directions"
   },
   "catalog": {
     "title": "Catalog",
@@ -135,7 +138,10 @@
     "processing": "Processing...",
     "backToCart": "Back to Cart",
     "orderPlaced": "Order placed successfully!",
-    "cartEmpty": "Your cart is empty"
+    "cartEmpty": "Your cart is empty",
+    "qty": "Qty",
+    "securePayment": "Your payment details are always encrypted and secure.",
+    "secureCheckout": "Secure checkout"
   },
   "auth": {
     "signIn": "Sign In",
@@ -144,6 +150,9 @@
     "signingIn": "Signing in...",
     "email": "Email",
     "password": "Password",
+    "enterPassword": "Enter your password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
     "noAccount": "Don't have an account?",
     "createOne": "Create one",
     "createAccount": "Create Account",
@@ -156,10 +165,10 @@
     "haveAccount": "Already have an account?",
     "welcomeBack": "Welcome Back",
     "continueJourney": "Continue your journey with us",
-    "joinPrestige": "Join Prestige",
+    "joinPrestige": "Join BELORA TASHKENT",
     "becomeMember": "Become part of an exclusive floral experience",
     "testAccounts": "Test Accounts",
-    "adminAccount": "Admin: admin@prestigegallery.com / admin123456",
+    "adminAccount": "Admin: admin@beloratashkent.com / admin123456",
     "customerAccount": "Customer: customer@test.com / customer123456",
     "welcomeMessage": "Welcome back",
     "registrationSuccess": "Welcome"
@@ -250,27 +259,94 @@
     "bespokeService": "Bespoke Service",
     "events": [
       {
+        "key": "wedding",
         "title": "Weddings",
         "subtitle": "Forever Blooms",
         "description": "From intimate elopements to grand celebrations, our wedding collections are designed to make your day unforgettable."
       },
       {
+        "key": "anniversary",
         "title": "Anniversaries",
         "subtitle": "Celebrate Love",
         "description": "Mark another beautiful year with arrangements as timeless as your love. Each petal tells a story."
       },
       {
+        "key": "corporate",
         "title": "Corporate",
         "subtitle": "Professional Elegance",
         "description": "Make a lasting impression with sophisticated arrangements for your office, events, and corporate gifting."
       },
       {
+        "key": "sympathy",
         "title": "Sympathy",
         "subtitle": "In Loving Memory",
         "description": "Express your deepest condolences with dignified, respectful tributes crafted with care and compassion."
       }
     ]
   },
+  "contacts": {
+    "title": "Get in Touch",
+    "subtitle": "Contact Us",
+    "address": "Chilanzar District, 17th Quarter, Building 40, Tashkent",
+    "phone": "+998 91 660 46 16",
+    "email": "hello@beloratashkent.com",
+    "workingHours": "Working Hours",
+    "hours": "Open 24/7",
+    "telegram": "Message us on Telegram",
+    "telegramDesc": "The fastest way to reach us — message us on Telegram in one tap",
+    "whatsapp": "Message us on WhatsApp",
+    "whatsappDesc": "You can also reach us via WhatsApp",
+    "formTitle": "Send Us a Message",
+    "formName": "Your name",
+    "formEmail": "Email",
+    "formMessage": "Message",
+    "formSend": "Send",
+    "formSending": "Sending...",
+    "formSuccess": "Message sent! We'll get back to you shortly.",
+    "followUs": "Follow Us"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Our Work",
+    "all": "All",
+    "premium": "Premium",
+    "seasonal": "Seasonal",
+    "wedding": "Wedding",
+    "empty": "No images yet"
+  },
+  "reviews": {
+    "title": "Customer Reviews",
+    "subtitle": "What They're Saying",
+    "rating": "rating",
+    "from": "of"
+  },
+  "testimonials": [
+    {
+      "name": "Sevara Akramova",
+      "text": "Ordered in the morning, delivered by lunch! The flowers were incredibly fresh and beautiful. Made my birthday unforgettable.",
+      "rating": 5
+    },
+    {
+      "name": "Jamshid Rakhimov",
+      "text": "Ordered a bouquet for my wife's anniversary. They created a truly elegant, luxurious arrangement — she was thrilled.",
+      "rating": 5
+    },
+    {
+      "name": "Malika Yusupova",
+      "text": "This is my second order already. Fresh, beautiful design every time. Best flower shop in Tashkent!",
+      "rating": 5
+    },
+    {
+      "name": "Aziz Karimov",
+      "text": "I've never experienced such quality and fast service. They gave me great advice over the phone and recommended the perfect option.",
+      "rating": 5
+    },
+    {
+      "name": "Dildora Samatova",
+      "text": "They decorated the hall for our wedding, beautifully blending Eastern and modern styles. Our guests were amazed.",
+      "rating": 5
+    }
+  ],
   "footer": {
     "description": "Curating the finest floral arrangements for those who appreciate the extraordinary. Every bloom, a statement.",
     "quickLinks": "Quick Links",
@@ -280,7 +356,7 @@
     "seasonalBlooms": "Seasonal Blooms",
     "weddingCollections": "Wedding Collections",
     "luxuryGifts": "Luxury Gifts",
-    "address": "12 Amir Temur St, Tashkent, Uzbekistan",
+    "address": "Chilanzar District, 17th Quarter, Building 40, Tashkent",
     "allRightsReserved": "All rights reserved.",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"

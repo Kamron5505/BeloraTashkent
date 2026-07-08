@@ -32,8 +32,8 @@
     "featured": "Tanlangan kolleksiya",
     "popularBouquets": "Ommabop guldastalar",
     "viewAll": "Barchasini ko'rish",
-    "whyUs": "Nega Prestige",
-    "prestigeDifference": "Prestige farqi",
+    "whyUs": "Nega BELORA TASHKENT",
+    "prestigeDifference": "BELORA TASHKENT farqi",
     "feature1Title": "Yuqori sifat",
     "feature1Desc": "Dunyoning eng yaxshi yetishtiruvchilaridan tanlangan gullar",
     "feature2Title": "Bepul yetkazib berish",
@@ -49,7 +49,10 @@
     "newsletterDesc": "Eksklyuziv takliflar, yangi kolleksiyalar va gul ilhomidan xabardor bo'ling.",
     "newsletterPlaceholder": "Elektron pochtangiz",
     "newsletterButton": "Obuna bo'lish",
-    "bespokeArrangements": "Maxsus kompozitsiyalar"
+    "bespokeArrangements": "Maxsus kompozitsiyalar",
+    "locationSubtitle": "Bizga tashrif buyuring",
+    "locationTitle": "Ateleyimizni toping",
+    "getDirections": "Yo'nalishni ko'rsatish"
   },
   "catalog": {
     "title": "Katalog",
@@ -142,7 +145,10 @@
     "processing": "Jarayonda...",
     "backToCart": "Savatga qaytish",
     "orderPlaced": "Buyurtma muvaffaqiyatli qabul qilindi!",
-    "cartEmpty": "Savatingiz bo'sh"
+    "cartEmpty": "Savatingiz bo'sh",
+    "qty": "Miqdor",
+    "securePayment": "To'lov ma'lumotlaringiz doimo shifrlangan va himoyalangan.",
+    "secureCheckout": "Xavfsiz buyurtma rasmiylashtirish"
   },
   "auth": {
     "signIn": "Kirish",
@@ -151,6 +157,9 @@
     "signingIn": "Kirilmoqda...",
     "email": "Elektron pochta",
     "password": "Parol",
+    "enterPassword": "Parolingizni kiriting",
+    "showPassword": "Parolni ko'rsatish",
+    "hidePassword": "Parolni yashirish",
     "noAccount": "Akkauntingiz yo'qmi?",
     "createOne": "Ro'yxatdan o'tish",
     "createAccount": "Ro'yxatdan o'tish",
@@ -163,10 +172,10 @@
     "haveAccount": "Akkauntingiz bormi?",
     "welcomeBack": "Xush kelibsiz",
     "continueJourney": "Sayohatingizni davom ettiring",
-    "joinPrestige": "Prestige'ga qo'shiling",
+    "joinPrestige": "BELORA TASHKENT'ga qo'shiling",
     "becomeMember": "Eksklyuziv gul tajribasining bir qismi bo'ling",
     "testAccounts": "Test akkauntlar",
-    "adminAccount": "Admin: admin@prestigegallery.com / admin123456",
+    "adminAccount": "Admin: admin@beloratashkent.com / admin123456",
     "customerAccount": "Mijoz: customer@test.com / customer123456",
     "welcomeMessage": "Xush kelibsiz",
     "registrationSuccess": "Xush kelibsiz"
@@ -257,21 +266,25 @@
     "bespokeService": "Maxsus xizmat",
     "events": [
       {
+        "key": "wedding",
         "title": "To'ylar",
         "subtitle": "Abadiy gullar",
         "description": "Kichik marosimlardan tortib katta bayramlargacha — to'y kolleksiyalarimiz kuntingizni unutilmas qilish uchun yaratilgan."
       },
       {
+        "key": "anniversary",
         "title": "Yubileylar",
         "subtitle": "Sevgini nishonlang",
         "description": "Yana bir go'zal yilni sevgingiz kabi abadiy kompozitsiyalar bilan nishonlang."
       },
       {
+        "key": "corporate",
         "title": "Korporativ",
         "subtitle": "Professional nafislik",
         "description": "Ofisingiz, tadbirlaringiz va sovg'alaringiz uchun nafis kompozitsiyalar bilan taassurot qoldiring."
       },
       {
+        "key": "sympathy",
         "title": "Hamdardlik",
         "subtitle": "Mehribon xotira",
         "description": "Chuqur hamdardligingizni g'amxo'rlik va hurmat bilan yaratilgan kompozitsiyalar orqali ifoda eting."
@@ -287,7 +300,7 @@
     "seasonalBlooms": "Mavsumiy gullar",
     "weddingCollections": "To'y kolleksiyalari",
     "luxuryGifts": "Hashamatli sovg'alar",
-    "address": "Amir Temur 12, Toshkent, O'zbekiston",
+    "address": "Chilonzor tumani, 17-kvartal, 40-uy, Toshkent",
     "allRightsReserved": "Barcha huquqlar himoyalangan.",
     "privacyPolicy": "Maxfiylik siyosati",
     "termsOfService": "Foydalanish shartlari"
@@ -318,11 +331,11 @@
   "contacts": {
     "title": "Kontaktlar",
     "subtitle": "Biz bilan bog'laning",
-    "address": "Amir Temur 12, Toshkent, O'zbekiston",
-    "phone": "+998 71 234 56 78",
-    "email": "hello@prestigegallery.com",
+    "address": "Chilonzor tumani, 17-kvartal, 40-uy, Toshkent",
+    "phone": "+998 91 660 46 16",
+    "email": "hello@beloratashkent.com",
     "workingHours": "Ish vaqti",
-    "hours": "Dushanba — Shanba: 9:00 — 20:00\nYakshanba: 10:00 — 18:00",
+    "hours": "24/7 ishlaymiz",
     "telegram": "Telegram orqali bog'laning",
     "telegramDesc": "Eng tezkor aloqa — Telegram orqali bir tugma bilan yozing",
     "whatsapp": "WhatsApp orqali bog'laning",

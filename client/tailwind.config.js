@@ -8,6 +8,9 @@ module.exports = {
     extend: {
       colors: {
         overlay: 'rgba(0, 0, 0, 0.5)',
+        // Fixed (non theme-reactive) near-black — for text/icons placed on the
+        // gold surface itself, which never changes between light/dark.
+        ink: '#0c0a08',
         charcoal: {
           50: 'rgb(var(--color-charcoal-50) / <alpha-value>)',
           100: 'rgb(var(--color-charcoal-100) / <alpha-value>)',
@@ -52,6 +55,9 @@ module.exports = {
           light: '#f3e8c9',
           DEFAULT: '#c9a84c',
           dark: '#a8852e',
+          // Theme-reactive: deep gold in light mode (base gold fails AA on white),
+          // same as base gold in dark mode (already 8.65:1 there).
+          ink: 'rgb(var(--color-gold-ink) / <alpha-value>)',
         },
       },
       fontFamily: {
@@ -62,7 +68,7 @@ module.exports = {
       },
       fontSize: {
         '2xs': ['0.625rem', { lineHeight: '0.875rem' }],
-        'hero': ['clamp(2.5rem, 8vw, 6rem)', { lineHeight: '1.1' }],
+        'hero': ['clamp(3rem, 10vw, 8rem)', { lineHeight: '1.2' }],
         'display': ['clamp(2rem, 5vw, 4rem)', { lineHeight: '1.15' }],
       },
       spacing: {
@@ -103,6 +109,10 @@ module.exports = {
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+      },
+      boxShadow: {
+        elevated: '0 8px 30px -6px rgba(0, 0, 0, 0.35)',
+        'glow-gold': '0 8px 24px -4px rgba(201, 168, 76, 0.35)',
       },
     },
   },

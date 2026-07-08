@@ -38,7 +38,7 @@ const useAuthStore = create(
       },
     }),
     {
-      name: 'prestige-auth',
+      name: 'belora-auth',
       partialize: (state) => ({
         user: state.user,
         isAuthenticated: state.isAuthenticated,

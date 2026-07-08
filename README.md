@@ -1,4 +1,4 @@
-# 🌹 Prestige Gallery — Premium Flower Shop
+# 🌹 BELORA TASHKENT — Premium Flower Shop
 
 A luxury flower shop e-commerce platform with a premium, boutique feel. Built with React (Vite), Express, MongoDB, and Tailwind CSS.
 
@@ -15,7 +15,7 @@ A luxury flower shop e-commerce platform with a premium, boutique feel. Built wi
 ## Project Structure
 
 ```
-prestige-gallery/
+belora-tashkent/
 ├── client/                 # React frontend
 │   ├── src/
 │   │   ├── components/     # Reusable UI components
@@ -80,7 +80,7 @@ npm run seed
 ```
 
 This creates:
-- **Admin:** admin@prestigegallery.com / admin123456
+- **Admin:** admin@beloratashkent.com / admin123456
 - **Customer:** customer@test.com / customer123456
 - 6 categories & 12 sample products
 

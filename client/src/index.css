@@ -26,6 +26,13 @@
     --color-bg-premium: linear-gradient(135deg, #ffffff 0%, #f5f0e8 50%, #e8e2d8 100%);
     --color-glass-bg: rgba(245, 240, 232, 0.8);
     --color-selection: rgba(201, 168, 76, 0.3);
+
+    /* Text opacity tiers, solved for WCAG AA (>=4.5:1) against charcoal-900 in this theme */
+    --color-text-secondary: 92 88 82;
+    --color-text-tertiary: 120 116 111;
+    --color-success: 70 128 106;
+    /* Deep gold variant for gold-as-text/border, legible on light surfaces (base gold fails AA on white) */
+    --color-gold-ink: 132 115 80;
   }
 
   /* Dark theme */
@@ -51,6 +58,13 @@
     --color-bg-premium: linear-gradient(135deg, #0c0a08 0%, #1a1712 50%, #1f1b16 100%);
     --color-glass-bg: rgba(12, 10, 8, 0.8);
     --color-selection: rgba(201, 168, 76, 0.4);
+
+    /* Text opacity tiers, solved for WCAG AA (>=4.5:1) against charcoal-900 in this theme */
+    --color-text-secondary: 157 154 148;
+    --color-text-tertiary: 125 122 117;
+    --color-success: 67 135 107;
+    /* Base gold already passes AA (8.65:1) on the dark surface, so gold-ink == gold here */
+    --color-gold-ink: 201 168 76;
   }
 
   * {
@@ -91,15 +105,15 @@
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center px-8 py-3 bg-gold text-charcoal-900 font-medium text-sm uppercase tracking-widest transition-all duration-300 hover:bg-gold-dark focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2 focus:ring-offset-charcoal-900 disabled:opacity-50 disabled:cursor-not-allowed;
+    @apply inline-flex items-center justify-center px-8 py-3 bg-gold text-ink font-medium text-sm uppercase tracking-widest transition-all duration-300 hover:bg-gold-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal-900 disabled:opacity-50 disabled:cursor-not-allowed;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center px-8 py-3 border border-ivory-300/30 text-ivory-100 font-medium text-sm uppercase tracking-widest transition-all duration-300 hover:bg-ivory-100/10 focus:outline-none focus:ring-2 focus:ring-ivory-300/30 disabled:opacity-50 disabled:cursor-not-allowed;
+    @apply inline-flex items-center justify-center px-8 py-3 border border-ivory-300/30 text-ivory-100 font-medium text-sm uppercase tracking-widest transition-all duration-300 hover:bg-ivory-100/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ivory-300/30 disabled:opacity-50 disabled:cursor-not-allowed;
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center px-6 py-2.5 border border-gold/40 text-gold text-sm uppercase tracking-widest transition-all duration-300 hover:bg-gold/10 focus:outline-none focus:ring-2 focus:ring-gold/30;
+    @apply inline-flex items-center justify-center px-6 py-2.5 border border-gold-ink/40 text-gold-ink text-sm uppercase tracking-widest transition-all duration-300 hover:bg-gold-ink/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/30;
   }
 
   .section-heading {
@@ -107,7 +121,25 @@
   }
 
   .section-subheading {
-    @apply font-sans text-ivory-300/60 text-xs uppercase tracking-[0.25em] font-medium;
+    @apply font-sans text-tertiary text-xs uppercase tracking-[0.25em] font-medium;
+  }
+
+  /* Standalone page H1 (PDP, auth pages, 404) — same family as .section-heading, larger */
+  .page-title {
+    @apply font-elegant text-4xl md:text-5xl lg:text-6xl text-ivory-100 leading-[1.1] tracking-tight;
+  }
+
+  /* Two-tier muted-text scale, both AA-safe in both themes (see index.css :root/.dark vars) */
+  .text-secondary {
+    color: rgb(var(--color-text-secondary));
+  }
+
+  .text-tertiary {
+    color: rgb(var(--color-text-tertiary));
+  }
+
+  .text-success {
+    color: rgb(var(--color-success));
   }
 
   .text-balance {
@@ -115,11 +147,11 @@
   }
 
   .heading-script {
-    @apply font-script text-gold;
+    @apply font-script text-gold-ink;
   }
 
   .text-elegant {
-    @apply font-elegant italic text-ivory-300/70;
+    @apply font-elegant italic text-secondary;
   }
 
   .brand-name {
@@ -127,7 +159,7 @@
   }
 
   .brand-name span {
-    @apply font-script text-gold text-2xl;
+    @apply font-script text-gold-ink text-2xl;
   }
 }
 

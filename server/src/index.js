@@ -47,7 +47,7 @@ app.use('/api/v1/orders', orderRoutes);
 
 // Health check
 app.get('/api/v1/health', (req, res) => {
-  res.json({ success: true, message: 'Prestige Gallery API is running', timestamp: new Date().toISOString() });
+  res.json({ success: true, message: 'BELORA TASHKENT API is running', timestamp: new Date().toISOString() });
 });
 
 // Error handling
@@ -55,6 +55,6 @@ app.use(errorHandler);
 
 // Start server
 app.listen(PORT, () => {
-  console.log(`\n✨ Prestige Gallery API running on http://localhost:${PORT}`);
+  console.log(`\n✨ BELORA TASHKENT API running on http://localhost:${PORT}`);
   console.log(`   Environment: ${process.env.NODE_ENV || 'development'}\n`);
 });

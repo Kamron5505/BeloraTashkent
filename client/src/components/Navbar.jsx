@@ -52,8 +52,8 @@ const Navbar = ({ onMenuClick }) => {
           <div className="flex items-center gap-4">
             <button
               onClick={onMenuClick}
-              className="lg:hidden text-ivory-100 hover:text-gold transition-colors"
-              aria-label="Open menu"
+              className="lg:hidden text-ivory-100 hover:text-gold-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 rounded-sm"
+              aria-label={t('common.openMenu', 'Open menu')}
             >
               <HiOutlineBars3 className="w-6 h-6" />
             </button>
@@ -63,9 +63,9 @@ const Navbar = ({ onMenuClick }) => {
               className="flex items-center gap-2 group"
             >
               <img
-                src="/images/logo.jpg"
-                alt="Prestige Gallery"
-                className="w-8 h-8 md:w-9 md:h-9 rounded-full object-cover opacity-90 group-hover:opacity-100 transition-all dark:ring-1 dark:ring-white/20 dark:ring-offset-2 dark:ring-offset-charcoal-900"
+                src="/images/main-logo-icon-transparent.png"
+                alt="BELORA TASHKENT"
+                className="w-9 h-9 md:w-10 md:h-10 object-contain opacity-90 group-hover:opacity-100 transition-all"
               />
             </Link>
           </div>
@@ -76,10 +76,11 @@ const Navbar = ({ onMenuClick }) => {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm uppercase tracking-[0.15em] transition-all duration-300 hover:text-gold relative py-1 ${
+                aria-current={location.pathname === link.path ? 'page' : undefined}
+                className={`text-sm uppercase tracking-[0.15em] transition-all duration-300 hover:text-gold-ink relative py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 ${
                   location.pathname === link.path
-                    ? 'text-gold after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-gold'
-                    : 'text-ivory-300/70'
+                    ? 'text-gold-ink after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-gold-ink'
+                    : 'text-secondary'
                 }`}
               >
                 {t(link.labelKey)}
@@ -91,10 +92,10 @@ const Navbar = ({ onMenuClick }) => {
           <div className="flex items-center gap-3 lg:gap-5">
             {/* Telegram */}
             <a
-              href="https://t.me/prestigegallery_uz"
+              href="https://t.me/belora_tashkent"
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:flex items-center gap-1.5 text-[#0088cc]/70 hover:text-[#0088cc] transition-colors text-xs uppercase tracking-wider"
+              className="hidden sm:flex items-center gap-1.5 text-[#0088cc]/80 hover:text-[#0088cc] transition-colors text-xs uppercase tracking-wider focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 rounded-sm"
               aria-label="Telegram"
             >
               <FaTelegramPlane className="w-4 h-4" />
@@ -102,26 +103,28 @@ const Navbar = ({ onMenuClick }) => {
 
             {/* Language Switcher */}
             <div className="hidden sm:flex items-center gap-1 border border-ivory-300/20 rounded px-2 py-1">
-              {LANGUAGES.map((lng) => (
-                <button
-                  key={lng.code}
-                  onClick={() => changeLanguage(lng.code)}
-                  className={`text-[11px] uppercase tracking-wider px-1.5 py-0.5 rounded transition-colors ${
-                    i18n.language === lng.code || (i18n.language?.startsWith(lng.code))
-                      ? 'text-gold bg-gold/10 font-medium'
-                      : 'text-ivory-300/50 hover:text-ivory-100'
-                  }`}
-                >
-                  {lng.label}
-                </button>
-              ))}
+              {LANGUAGES.map((lng) => {
+                const active = i18n.language === lng.code || i18n.language?.startsWith(lng.code);
+                return (
+                  <button
+                    key={lng.code}
+                    onClick={() => changeLanguage(lng.code)}
+                    aria-pressed={active}
+                    className={`text-[11px] uppercase tracking-wider px-1.5 py-0.5 rounded transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 ${
+                      active ? 'text-gold-ink bg-gold-ink/10 font-medium' : 'text-secondary hover:text-ivory-100'
+                    }`}
+                  >
+                    {lng.label}
+                  </button>
+                );
+              })}
             </div>
 
             {/* Theme Toggle */}
             <button
               onClick={toggleTheme}
-              className="text-ivory-300/70 hover:text-gold transition-colors"
-              aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+              className="text-secondary hover:text-gold-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 rounded-sm"
+              aria-label={isDark ? t('common.switchToLight', 'Switch to light mode') : t('common.switchToDark', 'Switch to dark mode')}
             >
               {isDark ? (
                 <HiOutlineSun className="w-5 h-5" />
@@ -133,7 +136,7 @@ const Navbar = ({ onMenuClick }) => {
             {isAdmin && (
               <Link
                 to="/admin"
-                className="hidden sm:block text-xs uppercase tracking-[0.15em] text-gold/70 hover:text-gold transition-colors"
+                className="hidden sm:block text-xs uppercase tracking-[0.15em] text-gold-ink/80 hover:text-gold-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 rounded-sm"
               >
                 {t('nav.admin')}
               </Link>
@@ -141,28 +144,28 @@ const Navbar = ({ onMenuClick }) => {
 
             <Link
               to="/account/favorites"
-              className="hidden sm:block text-ivory-300/70 hover:text-rose transition-colors"
-              aria-label="Favorites"
+              className="hidden sm:block text-secondary hover:text-rose transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 rounded-sm"
+              aria-label={t('nav.favorites')}
             >
               <HiOutlineHeart className="w-5 h-5" />
             </Link>
 
             <Link
               to={isAuthenticated ? '/account' : '/login'}
-              className="text-ivory-300/70 hover:text-gold transition-colors"
-              aria-label="Account"
+              className="text-secondary hover:text-gold-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 rounded-sm"
+              aria-label={t('nav.account', 'Account')}
             >
               <HiOutlineUser className="w-5 h-5" />
             </Link>
 
             <Link
               to="/cart"
-              className="text-ivory-300/70 hover:text-gold transition-colors relative"
-              aria-label="Cart"
+              className="text-secondary hover:text-gold-ink transition-colors relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-ink/50 rounded-sm"
+              aria-label={t('nav.cart')}
             >
               <HiOutlineShoppingBag className="w-5 h-5" />
               {itemCount > 0 && (
-                <span className="absolute -top-2 -right-2 w-4 h-4 bg-gold text-charcoal-900 text-[10px] font-bold flex items-center justify-center rounded-full">
+                <span className="absolute -top-2 -right-2 w-4 h-4 bg-gold text-ink text-[10px] font-bold flex items-center justify-center rounded-full">
                   {itemCount > 9 ? '9+' : itemCount}
                 </span>
               )}

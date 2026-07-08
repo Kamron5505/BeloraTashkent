@@ -4,7 +4,7 @@ const ThemeContext = createContext(null);
 
 export const ThemeProvider = ({ children }) => {
   const [isDark, setIsDark] = useState(() => {
-    const saved = localStorage.getItem('prestige-theme');
+    const saved = localStorage.getItem('belora-theme');
     if (saved) return saved === 'dark';
     return window.matchMedia('(prefers-color-scheme: dark)').matches;
   });
@@ -16,7 +16,7 @@ export const ThemeProvider = ({ children }) => {
     } else {
       root.classList.remove('dark');
     }
-    localStorage.setItem('prestige-theme', isDark ? 'dark' : 'light');
+    localStorage.setItem('belora-theme', isDark ? 'dark' : 'light');
   }, [isDark]);
 
   const toggleTheme = useCallback(() => {

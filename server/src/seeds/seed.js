@@ -19,37 +19,37 @@ const categories = [
     name: 'Premium Roses',
     slug: 'premium-roses',
     description: 'Luxury rose arrangements for every occasion',
-    image: 'https://res.cloudinary.com/demo/image/upload/v1/prestige-gallery/categories/roses',
+    image: 'https://res.cloudinary.com/demo/image/upload/v1/belora-tashkent/categories/roses',
   },
   {
     name: 'Seasonal Blooms',
     slug: 'seasonal-blooms',
     description: 'Fresh seasonal flowers at their peak',
-    image: 'https://res.cloudinary.com/demo/image/upload/v1/prestige-gallery/categories/seasonal',
+    image: 'https://res.cloudinary.com/demo/image/upload/v1/belora-tashkent/categories/seasonal',
   },
   {
     name: 'Wedding Collections',
     slug: 'wedding-collections',
     description: 'Elegant bridal bouquets and wedding decor',
-    image: 'https://res.cloudinary.com/demo/image/upload/v1/prestige-gallery/categories/wedding',
+    image: 'https://res.cloudinary.com/demo/image/upload/v1/belora-tashkent/categories/wedding',
   },
   {
     name: 'Bridal Bouquets',
     slug: 'bridal-bouquets',
     description: 'Hand-tied bridal arrangements for your special day',
-    image: 'https://res.cloudinary.com/demo/image/upload/v1/prestige-gallery/categories/bridal',
+    image: 'https://res.cloudinary.com/demo/image/upload/v1/belora-tashkent/categories/bridal',
   },
   {
     name: 'Luxury Gifts',
     slug: 'luxury-gifts',
     description: 'Premium gift sets and arrangements',
-    image: 'https://res.cloudinary.com/demo/image/upload/v1/prestige-gallery/categories/gifts',
+    image: 'https://res.cloudinary.com/demo/image/upload/v1/belora-tashkent/categories/gifts',
   },
   {
     name: 'Sympathy & Tributes',
     slug: 'sympathy-tributes',
     description: 'Respectful arrangements for remembrance',
-    image: 'https://res.cloudinary.com/demo/image/upload/v1/prestige-gallery/categories/sympathy',
+    image: 'https://res.cloudinary.com/demo/image/upload/v1/belora-tashkent/categories/sympathy',
   },
 ];
 
@@ -327,7 +327,7 @@ const seed = async () => {
     // Create admin user
     const admin = await User.create({
       name: 'Admin',
-      email: 'admin@prestigegallery.com',
+      email: 'admin@beloratashkent.com',
       password: 'admin123456',
       role: 'admin',
     });
@@ -383,7 +383,7 @@ const seed = async () => {
     console.log(`Created ${createdProducts.length} products`);
 
     console.log('\n🌷 Seed completed successfully!');
-    console.log('Admin credentials: admin@prestigegallery.com / admin123456');
+    console.log('Admin credentials: admin@beloratashkent.com / admin123456');
     console.log('Customer credentials: customer@test.com / customer123456');
 
     process.exit(0);

@@ -22,7 +22,7 @@ i18n
     detection: {
       order: ['localStorage', 'navigator'],
       caches: ['localStorage'],
-      lookupLocalStorage: 'prestige-lang',
+      lookupLocalStorage: 'belora-lang',
     },
   });
 

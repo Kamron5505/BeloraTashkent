@@ -75,7 +75,7 @@ const getMockData = (endpoint) => {
   // Get i18n language
   let lang = 'uz';
   try {
-    const stored = localStorage.getItem('prestige-lang');
+    const stored = localStorage.getItem('belora-lang');
     if (stored) lang = stored;
   } catch {}
 

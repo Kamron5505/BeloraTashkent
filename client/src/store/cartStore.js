@@ -93,7 +93,7 @@ const useCartStore = create(
       },
     }),
     {
-      name: 'prestige-cart',
+      name: 'belora-cart',
     }
   )
 );
